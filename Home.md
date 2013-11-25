@@ -1,1 +1,0 @@
-Welcome to the T-i-avatar---Avatar-Full-HD-m-i-nh-t wiki!
