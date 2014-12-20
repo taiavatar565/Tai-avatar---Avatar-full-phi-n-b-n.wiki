@@ -1,0 +1,5 @@
+<a href="http://www.taigamethethao.net/2014/07/game-co-vua.html">Tải game cờ vua</a> CHia sẻ game hay game cờ vua cực hay, tải game cờ vua hòa mình vào hội võ lâm bá đạo, game cờ vua hiện là game hàng triệu người tìm kiếm mỗi ngày
+Hình ảnh minh họa game cờ vua
+
+Giới thiệu <a href="http://www.taigamethethao.net/2014/07/game-co-vua.html">game cờ vua</a> với 32 quân cờ trên bên cờ cùng đối thủ tranh đấu căng thẳng qua từng ván cờ. Trong mỗi ván đấu đòi hỏi bạn phải có chiến lược và chiến thuật thật khôn ngoan để có thể lấy được con vua giành chiến thắng. Đó là những điều bạn có thể tìm thấy ở game cờ vua. Game cờ vua vừa để để giải trí vừa là môn thể thao để đấu giải. Nào cùng tải game cờ vua về máy để có thể vừa giải trí vừa rèn luyện trí não của mình.
+Nguồn trang <a href="http://camera-720.blogspot.com/">tải camera 720</a>, <a href="http://camera-720.blogspot.com/">camera 720</a>, <a href="http://camera-720.blogspot.com/">tải camera</a>
