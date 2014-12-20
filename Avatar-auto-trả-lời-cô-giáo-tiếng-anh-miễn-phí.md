@@ -1,0 +1,5 @@
+<a href="http://www.wapchoi.info/2013/09/tai-avatar-auto-tu-dong-tra-loi-co-giao.html">Tải avatar auto tự động trả lời cô giáo tiếng anh</a> là những thông tin bạn cần tìm về Tải avatar auto tự động trả lời cô giáo tiếng anh phiên bản đã được giải mã auto ,tải  Tải avatar auto tự động trả lời cô giáo tiếng anh , Tải avatar auto tự động trả lời cô giáo tiếng anh phiên bản pro nhất tự trả lời.
+bản hack bặc nhất <a href="http://www.wapchoi.info/2013/09/tai-avatar-auto-tu-dong-tra-loi-co-giao.html">avatar auto tự động trả lời cô giáo tiếng anh</a> chỉ có wapchoi.info phân phối- Phiên bản Avatar tự động trả lời cô giáo Tiếng Anh cải tiến bởi wapchoi.info.
+- Tự động ghi nhận câu hỏi của cô giáo và kết nối với Server dịch .
+- Vì trong tiếng Anh một từ có nhiều nghĩa nên đôi khi đáp án không chính xác, nhưng nói chung là chuẩn và an toàn ko bị khóa nick.
+nguồn trang <a href="http://www.wapchoi.info">Hack avatar</a> , <a href="http://www.taiarmy.net">tải army</a>
