@@ -1,0 +1,6 @@
+- Trong <a href="http://www.haytai.us">game 18</a> bạn là nhân vật có chiếc tay và mọi cử chỉ của bạn khi động nào nàng , nàng sẽ tự động rên lên qua các chỗ tam giác, nút đôi của nàng, khi nàng nứng quá game 18+ bạn sẽ dược chơi ngay cô khi đã chịu không nổi các thao tác mân mê của bạn. (tải game 18+ lưu ý khi bạn quan hệ nàng bạn ra trước bạn sẽ thua hãy để tàng lên tột dình cả 2 cùng ra luôn)
+- Tải game sexy 18+ số 2: này đồ họa 3D như ngoài đời nhiệm vụ của bạn hãy đưa nàng phòng rồi thực hiện các thao thác mà bạn muốn để thỏa mãn cơn dâm dục của nàng
+![](http://2.bp.blogspot.com/-jADCsIkEnm0/VG8GBA6Ry1I/AAAAAAAAIJ8/xifBmU4ZGOg/s320/gamesexlauxxanh.jpg)
+- <a href="http://www.haytai.us">Tải game 18</a> số 3 game với dàn người đẹp cực hot hình thật người thật game sexy 18+ này bạn hãy tìm nút cởi nhanh nhất với time quy định bạn sẽ cưởi áo người đẹp nhanh nhất. Khi chơi game 18 không chỉ cần sự nhanh tay nhanh mắt mà bạn còn được ngắm những bộ zú đẹp nhất người đẹp
+
+<a href="http://www.haytai.us">Tải game 18+</a> số 4 bạn sẽ vào vai một thợ hiếp dâm các cô gái ẩn lấp trong bụi, game Sexy thợ săn tình dục là bạn sẽ điều khiển một nhân vật đi săn tìm những kẻ đam mê Tình dục, nhiệm vụ của bạn là phải điều khiển nhân vật nữ sexy của mình chạy tránh khỏi những tên bạo dâm tiến đến gần bạn để quan hệ tình dục với nhân vật của bạn. 
